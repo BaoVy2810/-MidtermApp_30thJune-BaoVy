@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "751222294694",
+    "firebase_url": "https://midterm-k234111461-c1386-default-rtdb.firebaseio.com",
+    "project_id": "midterm-k234111461-c1386",
+    "storage_bucket": "midterm-k234111461-c1386.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:751222294694:android:f08ee3cb7a6ecde0900c67",
+        "android_client_info": {
+          "package_name": "com.midterm.tranngocbaovy_k234111461_k234112e"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYME1sq7Gj7etL4SyO_ury_qFqIaNOz9M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

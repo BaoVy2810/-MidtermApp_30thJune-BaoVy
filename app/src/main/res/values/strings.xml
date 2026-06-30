@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tiki Commerce</string>
+
+    <!-- Login -->
+    <string name="sign_in_title">Sign In</string>
+    <string name="sign_in_subtitle">Welcome back! Please enter your details.</string>
+    <string name="str_username">Username</string>
+    <string name="str_hint_username">Enter your username</string>
+    <string name="str_default_username">admin</string>
+    <string name="str_password">Password</string>
+    <string name="str_hint_password">Enter your password</string>
+    <string name="str_default_password">1234</string>
+    <string name="str_login_role">Login as</string>
+    <string name="str_role_admin">Admin</string>
+    <string name="str_role_customer">Customer</string>
+    <string name="msg_role_mismatch">Selected role does not match this account.</string>
+    <string name="str_save_login_infor">Save login info</string>
+    <string name="cd_toggle_password">Show or hide password</string>
+    <string name="str_login">Login</string>
+    <string name="str_exit">Exit</string>
+    <string name="str_login_system">LOGIN SYSTEM</string>
+    <string name="msg_login_success">Login successful!</string>
+    <string name="msg_login_failed">Incorrect username or password.</string>
+    <string name="msg_empty_fields">Please fill in all fields.</string>
+    <string name="msg_exit_confirm">Are you sure you want to exit?</string>
+    <string name="str_yes">Yes</string>
+    <string name="str_no">No</string>
+    <string name="msg_no_internet">No Internet connection!</string>
+    <string name="btn_back">&lt;</string>
+    <string name="btn_logout">Logout</string>
+    <string name="role_admin">Admin</string>
+    <string name="role_customer">Customer</string>
+    <string name="title_admin_home">Admin dashboard</string>
+    <string name="title_customer_home">Shop</string>
+    <string name="subtitle_admin_home">Sync Tiki data and manage the store</string>
+    <string name="subtitle_customer_home">Browse products and checkout</string>
+    <string name="section_data_sync">Data sync</string>
+    <string name="section_shopping">Shopping</string>
+    <string name="section_management">Management</string>
+
+    <!-- Main -->
+    <string name="welcome_default">Welcome</string>
+    <string name="welcome_user">Welcome %1$s (%2$s)</string>
+    <string name="db_status_loading">SQLite: checking…</string>
+    <string name="db_status">SQLite: %1$d categories, %2$d products</string>
+    <string name="btn_sync_categories">Sync Tiki categories</string>
+    <string name="btn_sync_products">Sync products (≥20/category)</string>
+    <string name="btn_view_products">Browse &amp; search products</string>
+    <string name="btn_cart">Cart &amp; checkout</string>
+    <string name="btn_admin">Admin panel</string>
+    <string name="toast_sync_categories_ok">Saved %1$d categories to SQLite</string>
+    <string name="toast_sync_categories_err">Category sync error: %1$s</string>
+    <string name="toast_sync_products_ok">Saved %1$d products to SQLite</string>
+    <string name="toast_sync_products_err">Product sync error: %1$s</string>
+    <string name="toast_sync_categories_first">Please sync categories first</string>
+    <string name="err_no_categories">No categories found. Run category sync first.</string>
+
+    <!-- Product list -->
+    <string name="title_search_products">Search products</string>
+    <string name="label_keyword">Keyword</string>
+    <string name="hint_keyword">Search by product name</string>
+    <string name="label_price_from">Price from</string>
+    <string name="label_price_to">Price to</string>
+    <string name="hint_min_price">0</string>
+    <string name="hint_max_price">Max</string>
+    <string name="btn_search">Search</string>
+    <string name="btn_view_cart">View cart</string>
+    <string name="btn_add_to_cart">Add to cart</string>
+    <string name="toast_added_to_cart">Added: %1$s</string>
+
+    <!-- Cart -->
+    <string name="title_cart">Shopping cart</string>
+    <string name="cart_total">Total: %1$s</string>
+    <string name="cart_total_default">Total: 0</string>
+    <string name="btn_checkout">Checkout</string>
+    <string name="btn_remove">Remove</string>
+    <string name="toast_checkout_ok">Payment successful! Order #%1$d</string>
+    <string name="toast_cart_empty">Your cart is empty!</string>
+
+    <!-- Admin -->
+    <string name="title_admin">Admin panel</string>
+    <string name="tab_orders">Orders</string>
+    <string name="tab_price_report">Price report</string>
+    <string name="tab_top_products">Top 10 products</string>
+    <string name="page_default">Page 1</string>
+    <string name="page_info">Page %1$d (LIMIT %2$d OFFSET %3$d)</string>
+    <string name="btn_prev_page">Previous</string>
+    <string name="btn_next_page">Next</string>
+    <string name="order_id">Order #%1$d</string>
+    <string name="report_q8_title">=== Q8: Price report by category ===</string>
+    <string name="report_title_price">Price report by category</string>
+    <string name="report_q8_empty">No data yet. Please sync products first.</string>
+    <string name="report_avg">  Avg: %1$s</string>
+    <string name="report_low"> | Low: %1$s</string>
+    <string name="report_high"> | High: %1$s</string>
+    <string name="report_q9_title">=== Q9: Top 10 potential products ===</string>
+    <string name="report_title_top">Top 10 potential products</string>
+    <string name="report_q9_subtitle">(rating ≥ 4.0, highest discount)</string>
+    <string name="report_q9_empty">No products match (rating ≥ 4.0 required).</string>
+    <string name="report_old_price">   Old: %1$s</string>
+    <string name="report_new_price"> → New: %1$s</string>
+    <string name="report_saved"> | Saved: %1$s</string>
+</resources>

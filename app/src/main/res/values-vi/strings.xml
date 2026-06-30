@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tiki Commerce</string>
+
+    <!-- Login -->
+    <string name="sign_in_title">Đăng nhập</string>
+    <string name="sign_in_subtitle">Chào mừng trở lại! Vui lòng nhập thông tin.</string>
+    <string name="str_username">Tên đăng nhập</string>
+    <string name="str_hint_username">Nhập tên đăng nhập</string>
+    <string name="str_default_username">admin</string>
+    <string name="str_password">Mật khẩu</string>
+    <string name="str_hint_password">Nhập mật khẩu</string>
+    <string name="str_default_password">1234</string>
+    <string name="str_login_role">Đăng nhập với vai trò</string>
+    <string name="str_role_admin">Quản trị viên</string>
+    <string name="str_role_customer">Khách hàng</string>
+    <string name="msg_role_mismatch">Vai trò chọn không khớp với tài khoản.</string>
+    <string name="str_save_login_infor">Lưu thông tin đăng nhập</string>
+    <string name="cd_toggle_password">Hiện hoặc ẩn mật khẩu</string>
+    <string name="str_login">Đăng nhập</string>
+    <string name="str_exit">Thoát</string>
+    <string name="str_login_system">HỆ THỐNG ĐĂNG NHẬP</string>
+    <string name="msg_login_success">Đăng nhập thành công!</string>
+    <string name="msg_login_failed">Sai tên đăng nhập hoặc mật khẩu.</string>
+    <string name="msg_empty_fields">Vui lòng nhập đầy đủ thông tin.</string>
+    <string name="msg_exit_confirm">Bạn có chắc chắn muốn thoát?</string>
+    <string name="str_yes">Có</string>
+    <string name="str_no">Không</string>
+    <string name="msg_no_internet">Mất kết nối Internet!</string>
+    <string name="btn_back">&lt;</string>
+    <string name="btn_logout">Đăng xuất</string>
+    <string name="role_admin">Quản trị</string>
+    <string name="role_customer">Khách hàng</string>
+    <string name="title_admin_home">Bảng điều khiển Admin</string>
+    <string name="title_customer_home">Mua sắm</string>
+    <string name="subtitle_admin_home">Đồng bộ dữ liệu Tiki và quản lý cửa hàng</string>
+    <string name="subtitle_customer_home">Xem sản phẩm và thanh toán</string>
+    <string name="section_data_sync">Đồng bộ dữ liệu</string>
+    <string name="section_shopping">Mua hàng</string>
+    <string name="section_management">Quản lý</string>
+
+    <!-- Main -->
+    <string name="welcome_default">Chào mừng</string>
+    <string name="welcome_user">Chào mừng %1$s (%2$s)</string>
+    <string name="db_status_loading">SQLite: đang kiểm tra…</string>
+    <string name="db_status">SQLite: %1$d danh mục, %2$d sản phẩm</string>
+    <string name="btn_sync_categories">Tải danh mục Tiki</string>
+    <string name="btn_sync_products">Tải sản phẩm (≥20/danh mục)</string>
+    <string name="btn_view_products">Xem &amp; tìm sản phẩm</string>
+    <string name="btn_cart">Giỏ hàng &amp; thanh toán</string>
+    <string name="btn_admin">Quản trị Admin</string>
+    <string name="toast_sync_categories_ok">Đã lưu %1$d danh mục vào SQLite</string>
+    <string name="toast_sync_categories_err">Lỗi tải danh mục: %1$s</string>
+    <string name="toast_sync_products_ok">Đã lưu %1$d sản phẩm vào SQLite</string>
+    <string name="toast_sync_products_err">Lỗi tải sản phẩm: %1$s</string>
+    <string name="toast_sync_categories_first">Hãy tải danh mục trước</string>
+    <string name="err_no_categories">Chưa có danh mục. Hãy chạy tải danh mục trước.</string>
+
+    <!-- Product list -->
+    <string name="title_search_products">Tìm kiếm sản phẩm</string>
+    <string name="label_keyword">Từ khóa</string>
+    <string name="hint_keyword">Tìm theo tên sản phẩm</string>
+    <string name="label_price_from">Giá từ</string>
+    <string name="label_price_to">Giá đến</string>
+    <string name="hint_min_price">0</string>
+    <string name="hint_max_price">Max</string>
+    <string name="btn_search">Tìm kiếm</string>
+    <string name="btn_view_cart">Xem giỏ hàng</string>
+    <string name="btn_add_to_cart">Thêm vào giỏ</string>
+    <string name="toast_added_to_cart">Đã thêm: %1$s</string>
+
+    <!-- Cart -->
+    <string name="title_cart">Giỏ hàng</string>
+    <string name="cart_total">Tổng: %1$s</string>
+    <string name="cart_total_default">Tổng: 0</string>
+    <string name="btn_checkout">Thanh toán</string>
+    <string name="btn_remove">Xóa</string>
+    <string name="toast_checkout_ok">Thanh toán thành công! Mã đơn #%1$d</string>
+    <string name="toast_cart_empty">Giỏ hàng trống!</string>
+
+    <!-- Admin -->
+    <string name="title_admin">Quản trị Admin</string>
+    <string name="tab_orders">Đơn hàng</string>
+    <string name="tab_price_report">Báo cáo giá</string>
+    <string name="tab_top_products">Top 10 SP</string>
+    <string name="page_default">Trang 1</string>
+    <string name="page_info">Trang %1$d (LIMIT %2$d OFFSET %3$d)</string>
+    <string name="btn_prev_page">Trang trước</string>
+    <string name="btn_next_page">Trang sau</string>
+    <string name="order_id">Đơn #%1$d</string>
+    <string name="report_q8_title">=== Câu 8: Báo cáo giá theo danh mục ===</string>
+    <string name="report_title_price">Báo cáo giá theo danh mục</string>
+    <string name="report_q8_empty">Chưa có dữ liệu. Hãy tải sản phẩm trước.</string>
+    <string name="report_avg">  TB: %1$s</string>
+    <string name="report_low"> | Thấp: %1$s</string>
+    <string name="report_high"> | Cao: %1$s</string>
+    <string name="report_q9_title">=== Câu 9: Top 10 SP tiềm năng ===</string>
+    <string name="report_title_top">Top 10 sản phẩm tiềm năng</string>
+    <string name="report_q9_subtitle">(rating ≥ 4.0, giảm giá cao nhất)</string>
+    <string name="report_q9_empty">Chưa có SP đủ điều kiện (cần rating ≥ 4.0).</string>
+    <string name="report_old_price">   Giá cũ: %1$s</string>
+    <string name="report_new_price"> → Mới: %1$s</string>
+    <string name="report_saved"> | Tiết kiệm: %1$s</string>
+</resources>
